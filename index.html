@@ -1,1 +1,116 @@
-<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Azee studio</title><p>Azee studio</p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Azee studio makes simple, helpful mobile apps.">
+<title>Azee studio</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+  :root {
+    --bg: #0B0B14;
+    --surface: #15152A;
+    --border: #2A2A4A;
+    --text: #FFFFFF;
+    --muted: #A6A6C8;
+    --pink: #FF3EA5;
+    --pink-soft: rgba(255, 62, 165, 0.14);
+    --cyan: #22D3EE;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(255, 62, 165, 0.16), transparent 70%), var(--bg);
+    color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 16px 32px; }
+  header { text-align: center; margin-bottom: 40px; }
+  .logo {
+    width: 64px; height: 64px; margin: 0 auto 16px; border-radius: 18px;
+    display: grid; place-items: center;
+    background: var(--pink-soft); border: 1px solid var(--pink);
+    font-weight: 800; font-size: 26px; color: var(--pink);
+  }
+  h1 { font-size: 34px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.5px; }
+  .tagline { color: var(--muted); margin: 0; }
+  h2 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 1px;
+    color: var(--muted); margin: 0 0 12px 4px;
+  }
+  .card {
+    display: flex; gap: 20px; align-items: center;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 20px; padding: 20px;
+  }
+  .card img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
+  .card h3 { margin: 0 0 4px; font-size: 22px; }
+  .card p { margin: 0 0 14px; color: var(--muted); font-size: 15px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 9px 16px; border-radius: 999px;
+    font-weight: 700; font-size: 14px; text-decoration: none;
+    background: var(--pink); color: var(--bg);
+  }
+  .badge.soon { background: transparent; color: var(--cyan); border: 1px solid var(--cyan); }
+  .links { margin-top: 12px; font-size: 14px; }
+  .links a { color: var(--cyan); text-decoration: none; margin-right: 16px; }
+  .links a:hover, .badge:hover { text-decoration: underline; }
+  .contact {
+    margin-top: 32px; text-align: center;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 20px; padding: 20px;
+  }
+  .contact h2 { margin-left: 0; }
+  .contact p { margin: 0 0 6px; color: var(--muted); }
+  .contact a { color: var(--cyan); font-weight: 700; text-decoration: none; word-break: break-all; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 40px; }
+  @media (max-width: 520px) {
+    main { padding-top: 40px; }
+    h1 { font-size: 28px; }
+    .card { flex-direction: column; text-align: center; }
+    .links a { margin: 0 8px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo" aria-hidden="true">A</div>
+    <h1>Azee studio</h1>
+    <p class="tagline">Simple, helpful mobile apps.</p>
+  </header>
+
+  <section aria-labelledby="apps">
+    <h2 id="apps">Our apps</h2>
+
+    <article class="card">
+      <img src="cheatvault-icon.png" alt="CheatVault app icon" width="96" height="96">
+      <div>
+        <h3>CheatVault</h3>
+        <p>A fan-made guide with all 61 GTA 6 cheat codes for PS5 and Xbox, practice mode, an unlock tracker and 9 languages.</p>
+        <!-- When the app is live on Google Play, replace this span with:
+             <a class="badge" href="https://play.google.com/store/apps/details?id=com.azeestudio.cheatvault">Get it on Google Play</a> -->
+        <span class="badge soon">Coming soon on Google Play</span>
+        <div class="links">
+          <a href="https://azeemkhannn.github.io/2acypeeabf/privacy.html">Privacy Policy</a>
+          <a href="https://azeemkhannn.github.io/2acypeeabf/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="contact" aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <p>Questions, feedback or business enquiries:</p>
+    <a href="mailto:azeestudio7@gmail.com">azeestudio7@gmail.com</a>
+  </section>
+
+  <footer>
+    <p>© 2026 Azee studio. CheatVault is a fan-made guide and is not affiliated with Rockstar Games or Take-Two Interactive.</p>
+  </footer>
+</main>
+</body>
+</html>
